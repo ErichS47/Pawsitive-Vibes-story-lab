@@ -1,0 +1,6 @@
+{
+  "name": "PAWSITIVEVIBES STORY LAB",
+  "description": "Tier-1 High-RPM editorial fact-checking, originality gate, Facebook caption, and Canva title studio powered by Gemini with Google Search Grounding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
